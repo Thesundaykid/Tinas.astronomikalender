@@ -1,0 +1,2829 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Astronomikalender Danmark//DA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astronomikalender Danmark
+X-WR-TIMEZONE:Europe/Copenhagen
+X-WR-CALDESC:Fuldmåner, meteorregn og sæsonens stjernehimmel set fra D
+ anmark.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202601031004@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260103T100404Z
+DTEND:20260103T110404Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 11:04 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202602012210@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260201T221026Z
+DTEND:20260201T231026Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 23:10 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202603031139@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260303T113905Z
+DTEND:20260303T123905Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 12:39 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260320T144645Z
+DTEND:20260320T154645Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 15:46 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202604020213@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260402T021310Z
+DTEND:20260402T031310Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 04:13 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202605011724@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260501T172424Z
+DTEND:20260501T182424Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 19:24 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202605310846@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260531T084625Z
+DTEND:20260531T094625Z
+SUMMARY:🌕 Fuldmåne – Blå måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 10:46 dansk tid. Det tradit
+ ionelle månedsnavn er blå måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260621T082605Z
+DTEND:20260621T092605Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 10:26 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202606292357@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260629T235752Z
+DTEND:20260630T005752Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 01:57 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202607291436@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260729T143652Z
+DTEND:20260729T153652Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 16:36 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260730
+DTEND;VALUE=DATE:20260731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202608280419@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260828T041939Z
+DTEND:20260828T051939Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 06:19 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260923T000640Z
+DTEND:20260923T010640Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 02:06 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202609261650@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20260926T165012Z
+DTEND:20260926T175012Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:50 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202610260412@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20261026T041257Z
+DTEND:20261026T051257Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:12 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202611241454@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20261124T145440Z
+DTEND:20261124T155440Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 15:54 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20261221T205122Z
+DTEND:20261221T215122Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 21:51 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2026@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202612240129@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20261224T012922Z
+DTEND:20261224T022922Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 02:29 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202701221218@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270122T121830Z
+DTEND:20270122T131830Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 13:18 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202702202324@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270220T232443Z
+DTEND:20270221T002443Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 00:24 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270320T202604Z
+DTEND:20270320T212604Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 21:26 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202703221044@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270322T104454Z
+DTEND:20270322T114454Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 11:44 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202704202228@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270420T222816Z
+DTEND:20270420T232816Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 00:28 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202705201100@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270520T110008Z
+DTEND:20270520T120008Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 13:00 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202706190045@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270619T004532Z
+DTEND:20270619T014532Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 02:45 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270621T141152Z
+DTEND:20270621T151152Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 16:11 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202707181546@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270718T154606Z
+DTEND:20270718T164606Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 17:46 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202708170729@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270817T072950Z
+DTEND:20270817T082950Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 09:29 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202709152304@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270915T230445Z
+DTEND:20270916T000445Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 01:04 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20270923T060228Z
+DTEND:20270923T070228Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 08:02 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202710151348@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20271015T134812Z
+DTEND:20271015T144812Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 15:48 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202711140327@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20271114T032701Z
+DTEND:20271114T042701Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 04:27 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202712131609@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20271213T160957Z
+DTEND:20271213T170957Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 17:09 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20271222T024327Z
+DTEND:20271222T034327Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 03:43 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202801120404@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280112T040413Z
+DTEND:20280112T050413Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:04 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202802101504@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280210T150450Z
+DTEND:20280210T160450Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 16:04 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280301
+DTEND;VALUE=DATE:20280302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202803110107@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280311T010715Z
+DTEND:20280311T020715Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 02:07 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280315
+DTEND;VALUE=DATE:20280316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280320T021818Z
+DTEND:20280320T031818Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 03:18 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202804091027@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280409T102747Z
+DTEND:20280409T112747Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 12:27 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280506
+DTEND;VALUE=DATE:20280507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202805081950@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280508T195000Z
+DTEND:20280508T205000Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 21:50 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202806070609@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280607T060957Z
+DTEND:20280607T070957Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 08:09 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280615
+DTEND;VALUE=DATE:20280616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280620T200244Z
+DTEND:20280620T210244Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 22:02 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202807061812@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280706T181201Z
+DTEND:20280706T191201Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 20:12 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280730
+DTEND;VALUE=DATE:20280731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202808050810@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280805T081059Z
+DTEND:20280805T091059Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 10:10 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202809032348@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280903T234849Z
+DTEND:20280904T004849Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 01:48 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20280922T114618Z
+DTEND:20280922T124618Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 13:46 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20280926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202810031626@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20281003T162613Z
+DTEND:20281003T172613Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:26 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281021
+DTEND;VALUE=DATE:20281022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202811020918@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20281102T091830Z
+DTEND:20281102T101830Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 10:18 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281105
+DTEND;VALUE=DATE:20281106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281112
+DTEND;VALUE=DATE:20281113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281115
+DTEND;VALUE=DATE:20281116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202812020141@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20281202T014121Z
+DTEND:20281202T024121Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 02:41 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281214
+DTEND;VALUE=DATE:20281215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281215
+DTEND;VALUE=DATE:20281216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20281221T082116Z
+DTEND:20281221T092116Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 09:21 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2028@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20281222
+DTEND;VALUE=DATE:20281223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202812311649@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20281231T164938Z
+DTEND:20281231T174938Z
+SUMMARY:🌕 Fuldmåne – Blå måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 17:49 dansk tid. Det tradit
+ ionelle månedsnavn er blå måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290103
+DTEND;VALUE=DATE:20290104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202901300604@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290130T060445Z
+DTEND:20290130T070445Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 07:04 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202902281711@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290228T171126Z
+DTEND:20290228T181126Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:11 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290301
+DTEND;VALUE=DATE:20290302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290315
+DTEND;VALUE=DATE:20290316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290320T080252Z
+DTEND:20290320T090252Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 09:02 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202903300227@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290330T022735Z
+DTEND:20290330T032735Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 04:27 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290415
+DTEND;VALUE=DATE:20290416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290422
+DTEND;VALUE=DATE:20290423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202904281037@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290428T103758Z
+DTEND:20290428T113758Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 12:37 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290506
+DTEND;VALUE=DATE:20290507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290520
+DTEND;VALUE=DATE:20290521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202905271838@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290527T183840Z
+DTEND:20290527T193840Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 20:38 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290615
+DTEND;VALUE=DATE:20290616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290621T014931Z
+DTEND:20290621T024931Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 03:49 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202906260323@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290626T032328Z
+DTEND:20290626T042328Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:23 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290715
+DTEND;VALUE=DATE:20290716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202907251336@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290725T133655Z
+DTEND:20290725T143655Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 15:36 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290730
+DTEND;VALUE=DATE:20290731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290813
+DTEND;VALUE=DATE:20290814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290820
+DTEND;VALUE=DATE:20290821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202908240152@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290824T015230Z
+DTEND:20290824T025230Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 03:52 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290915
+DTEND;VALUE=DATE:20290916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202909221630@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290922T163033Z
+DTEND:20290922T173033Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:30 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20290922T173905Z
+DTEND:20290922T183905Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 19:39 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20290925
+DTEND;VALUE=DATE:20290926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291015
+DTEND;VALUE=DATE:20291016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291021
+DTEND;VALUE=DATE:20291022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202910220928@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20291022T092848Z
+DTEND:20291022T102848Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 11:28 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291112
+DTEND;VALUE=DATE:20291113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291115
+DTEND;VALUE=DATE:20291116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291117
+DTEND;VALUE=DATE:20291118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202911210404@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20291121T040414Z
+DTEND:20291121T050414Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:04 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291214
+DTEND;VALUE=DATE:20291215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291215
+DTEND;VALUE=DATE:20291216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-202912202247@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20291220T224741Z
+DTEND:20291220T234741Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 23:47 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20291221T141534Z
+DTEND:20291221T151534Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 15:15 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2029@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20291222
+DTEND;VALUE=DATE:20291223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300103
+DTEND;VALUE=DATE:20300104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300115
+DTEND;VALUE=DATE:20300116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203001191555@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300119T155536Z
+DTEND:20300119T165536Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 16:55 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203002180621@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300218T062109Z
+DTEND:20300218T072109Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 07:21 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300301
+DTEND;VALUE=DATE:20300302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300315
+DTEND;VALUE=DATE:20300316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203003191757@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300319T175742Z
+DTEND:20300319T185742Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:57 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300320T135304Z
+DTEND:20300320T145304Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 14:53 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300415
+DTEND;VALUE=DATE:20300416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203004180321@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300418T032109Z
+DTEND:20300418T042109Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:21 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300422
+DTEND;VALUE=DATE:20300423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300506
+DTEND;VALUE=DATE:20300507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203005171120@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300517T112019Z
+DTEND:20300517T122019Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 13:20 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300520
+DTEND;VALUE=DATE:20300521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300615
+DTEND;VALUE=DATE:20300616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203006151842@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300615T184207Z
+DTEND:20300615T194207Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 20:42 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300621T073232Z
+DTEND:20300621T083232Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 09:32 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300715
+DTEND;VALUE=DATE:20300716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203007150213@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300715T021301Z
+DTEND:20300715T031301Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 04:13 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300730
+DTEND;VALUE=DATE:20300731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300813
+DTEND;VALUE=DATE:20300814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203008131045@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300813T104532Z
+DTEND:20300813T114532Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 12:45 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300820
+DTEND;VALUE=DATE:20300821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203009112119@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300911T211903Z
+DTEND:20300911T221903Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 23:19 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300915
+DTEND;VALUE=DATE:20300916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20300922T232824Z
+DTEND:20300923T002824Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 01:28 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20300925
+DTEND;VALUE=DATE:20300926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301008
+DTEND;VALUE=DATE:20301009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203010111047@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20301011T104754Z
+DTEND:20301011T114754Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 12:47 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301015
+DTEND;VALUE=DATE:20301016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301021
+DTEND;VALUE=DATE:20301022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301105
+DTEND;VALUE=DATE:20301106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203011100331@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20301110T033130Z
+DTEND:20301110T043130Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 04:31 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301112
+DTEND;VALUE=DATE:20301113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301115
+DTEND;VALUE=DATE:20301116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301117
+DTEND;VALUE=DATE:20301118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203012092241@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20301209T224142Z
+DTEND:20301209T234142Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 23:41 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301214
+DTEND;VALUE=DATE:20301215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301215
+DTEND;VALUE=DATE:20301216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20301221T201043Z
+DTEND:20301221T211043Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 21:10 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2030@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20301222
+DTEND;VALUE=DATE:20301223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-kvadrantiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310103
+DTEND;VALUE=DATE:20310104
+SUMMARY:☄️ Kvadrantiderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Kort\, skarpt maksimum\;
+  find et mørkt sted med frit udsyn mod nordøst. Maksimum er en progno
+ se og kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203101081827@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310108T182704Z
+DTEND:20310108T192704Z
+SUMMARY:🌕 Fuldmåne – Ulvemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 19:27 dansk tid. Det tradit
+ ionelle månedsnavn er ulvemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0115-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310115
+DTEND;VALUE=DATE:20310116
+SUMMARY:✨ Vinterhimlen er bedst
+DESCRIPTION:Orion\, Sirius\, Tyren og Plejaderne står flot på aftenhim
+ len. Lange mørke nætter giver gode observationsforhold.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203102071247@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310207T124734Z
+DTEND:20310207T134734Z
+SUMMARY:🌕 Fuldmåne – Snemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 13:47 dansk tid. Det tradit
+ ionelle månedsnavn er snemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0301-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310301
+DTEND;VALUE=DATE:20310302
+SUMMARY:✨ Galaksesæsonen begynder
+DESCRIPTION:Foråret er godt til galakser i Løven\, Jomfruen og Store B
+ jørn. En kikkert eller et lille teleskop hjælper.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203103090431@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310309T043100Z
+DTEND:20310309T053100Z
+SUMMARY:🌕 Fuldmåne – Ormemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:31 dansk tid. Det tradit
+ ionelle månedsnavn er ormemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0315-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310315
+DTEND;VALUE=DATE:20310316
+SUMMARY:✨ Zodiakallys om aftenen
+DESCRIPTION:Omkring nymåne kan en svag lyskile ses mod vest efter tusm
+ ørket fra et meget mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-march-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310320T194217Z
+DTEND:20310320T204217Z
+SUMMARY:☀️ Forårsjævndøgn
+DESCRIPTION:Astronomisk forårsjævndøgn indtræffer cirka kl. 20:42 dan
+ sk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203104071722@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310407T172235Z
+DTEND:20310407T182235Z
+SUMMARY:🌕 Fuldmåne – Lyserød måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 19:22 dansk tid. Det tradit
+ ionelle månedsnavn er lyserød måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0415-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310415
+DTEND;VALUE=DATE:20310416
+SUMMARY:✨ Karlsvognen står højt
+DESCRIPTION:Forårsaftener er gode til at bruge Karlsvognen som vejvise
+ r til Nordstjernen\, Arcturus og Spica.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-lyriderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310422
+DTEND;VALUE=DATE:20310423
+SUMMARY:☄️ Lyriderne – forventet maksimum
+DESCRIPTION:Bedst sent på natten og før daggry. Ofte 10–20 meteorer i
+  timen under mørk himmel. Maksimum er en prognose og kan forskydes\; 
+ tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-eta-aquariiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310506
+DTEND;VALUE=DATE:20310507
+SUMMARY:☄️ Eta-Aquariiderne – forventet maksimum
+DESCRIPTION:Bedst før daggry. Radianten står lavt fra Danmark\, men en
+ kelte hurtige meteorer kan ses. Maksimum er en prognose og kan forsky
+ des\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203105070341@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310507T034107Z
+DTEND:20310507T044107Z
+SUMMARY:🌕 Fuldmåne – Blomstermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 05:41 dansk tid. Det tradit
+ ionelle månedsnavn er blomstermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0520-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310520
+DTEND;VALUE=DATE:20310521
+SUMMARY:✨ Sæson for lysende natskyer
+DESCRIPTION:Fra slutningen af maj til begyndelsen af august kan sølvbl
+ å natskyer ses lavt mod nord omkring midnat.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203106051159@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310605T115942Z
+DTEND:20310605T125942Z
+SUMMARY:🌕 Fuldmåne – Jordbærmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 13:59 dansk tid. Det tradit
+ ionelle månedsnavn er jordbærmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0615-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310615
+DTEND;VALUE=DATE:20310616
+SUMMARY:✨ De lyse nætter
+DESCRIPTION:I Danmark bliver himlen ikke helt astronomisk mørk omkring
+  midsommer. Fokusér på Månen\, planeter og lysende natskyer.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-june-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310621T131824Z
+DTEND:20310621T141824Z
+SUMMARY:☀️ Sommersolhverv
+DESCRIPTION:Astronomisk sommersolhverv indtræffer cirka kl. 15:18 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203107041902@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310704T190228Z
+DTEND:20310704T200228Z
+SUMMARY:🌕 Fuldmåne – Bukkemåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 21:02 dansk tid. Det tradit
+ ionelle månedsnavn er bukkemåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0715-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310715
+DTEND;VALUE=DATE:20310716
+SUMMARY:✨ Sommertrianglen
+DESCRIPTION:Vega\, Deneb og Altair danner Sommertrianglen og er en god
+  indgang til sommerens stjernehimmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-delta-aquariider-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310730
+DTEND;VALUE=DATE:20310731
+SUMMARY:☄️ Sydlige Delta-Aquariider – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Radianten står lavt fra Danmark\; kig 
+ mod syd og sydøst. Maksimum er en prognose og kan forskydes\; tjek al
+ tid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203108030146@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310803T014644Z
+DTEND:20310803T024644Z
+SUMMARY:🌕 Fuldmåne – Størmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 03:46 dansk tid. Det tradit
+ ionelle månedsnavn er størmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-perseiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310813
+DTEND;VALUE=DATE:20310814
+SUMMARY:☄️ Perseiderne – forventet maksimum
+DESCRIPTION:Årets mest populære meteorregn. Se fra ca. kl. 23 til dagg
+ ry\; giv øjnene 20–30 minutter til at vænne sig til mørket. Maksimu
+ m er en prognose og kan forskydes\; tjek altid årets IMO-kalender tæt
+  på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0820-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310820
+DTEND;VALUE=DATE:20310821
+SUMMARY:✨ Mælkevejssæson
+DESCRIPTION:Fra sensommer til tidligt efterår er Mælkevejen tydeligst 
+ fra mørke steder uden måneskin.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203109010921@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310901T092142Z
+DTEND:20310901T102142Z
+SUMMARY:🌕 Fuldmåne – Høstmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 11:21 dansk tid. Det tradit
+ ionelle månedsnavn er høstmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0915-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310915
+DTEND;VALUE=DATE:20310916
+SUMMARY:✨ Nordlyssæsonen begynder
+DESCRIPTION:Fra efterårsjævndøgn til forår er mørket tilbage. Kig mo
+ d nord ved høj solaktivitet og klar himmel.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-september-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310923T051637Z
+DTEND:20310923T061637Z
+SUMMARY:☀️ Efterårsjævndøgn
+DESCRIPTION:Astronomisk efterårsjævndøgn indtræffer cirka kl. 07:16 d
+ ansk tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-0925-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20310925
+DTEND;VALUE=DATE:20310926
+SUMMARY:✨ Andromedagalaksen
+DESCRIPTION:Andromedagalaksen står godt på efterårshimlen og kan ses m
+ ed det blotte øje fra et mørkt sted.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203109301859@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20310930T185904Z
+DTEND:20310930T195904Z
+SUMMARY:🌕 Fuldmåne – Blå måne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 20:59 dansk tid. Det tradit
+ ionelle månedsnavn er blå måne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-draconiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311008
+DTEND;VALUE=DATE:20311009
+SUMMARY:☄️ Draconiderne – forventet maksimum
+DESCRIPTION:Bedst tidligt på aftenen. Aktiviteten varierer meget fra å
+ r til år. Maksimum er en prognose og kan forskydes\; tjek altid årets
+  IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1015-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311015
+DTEND;VALUE=DATE:20311016
+SUMMARY:✨ Zodiakallys før daggry
+DESCRIPTION:Omkring nymåne kan zodiakallyset ses som en svag lyskile m
+ od øst før morgengry.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-orioniderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311021
+DTEND;VALUE=DATE:20311022
+SUMMARY:☄️ Orioniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat og før daggry. Hurtige meteorer fra Hal
+ leys komet. Maksimum er en prognose og kan forskydes\; tjek altid åre
+ ts IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203110300733@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20311030T073355Z
+DTEND:20311030T083355Z
+SUMMARY:🌕 Fuldmåne – Jægermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 08:33 dansk tid. Det tradit
+ ionelle månedsnavn er jægermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-sydlige-taurider-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311105
+DTEND;VALUE=DATE:20311106
+SUMMARY:☄️ Sydlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men ofte langsomme og meget klare ildkugler.
+  Maksimum er en prognose og kan forskydes\; tjek altid årets IMO-kale
+ nder tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-nordlige-taurider-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311112
+DTEND;VALUE=DATE:20311113
+SUMMARY:☄️ Nordlige Taurider – forventet maksimum
+DESCRIPTION:Få meteorer\, men gode muligheder for klare ildkugler genn
+ em en længere periode. Maksimum er en prognose og kan forskydes\; tje
+ k altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1115-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311115
+DTEND;VALUE=DATE:20311116
+SUMMARY:✨ Plejaderne og vinterstjernerne vender tilbage
+DESCRIPTION:Tyren\, Plejaderne og Orion bliver igen markante på aftenh
+ imlen.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-leoniderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311117
+DTEND;VALUE=DATE:20311118
+SUMMARY:☄️ Leoniderne – forventet maksimum
+DESCRIPTION:Bedst efter midnat. Normalt moderat aktivitet\, men berømt
+  for sjældne meteorstorme. Maksimum er en prognose og kan forskydes\;
+  tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203111282319@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20311128T231939Z
+DTEND:20311129T001939Z
+SUMMARY:🌕 Fuldmåne – Bævermåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 00:19 dansk tid. Det tradit
+ ionelle månedsnavn er bævermåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-geminiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311214
+DTEND;VALUE=DATE:20311215
+SUMMARY:☄️ Geminiderne – forventet maksimum
+DESCRIPTION:En af årets bedste meteorregne. Kan ses hele aftenen og na
+ tten\; mange klare og langsomme meteorer. Maksimum er en prognose og 
+ kan forskydes\; tjek altid årets IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seasonal-1215-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311215
+DTEND;VALUE=DATE:20311216
+SUMMARY:✨ Årets længste astronominætter
+DESCRIPTION:Udnyt de lange nætter til stjernebilleder\, meteorregn og 
+ observation med kikkert eller teleskop.
+CATEGORIES:Sæsonens himmel
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:meteor-ursiderne-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART;VALUE=DATE:20311222
+DTEND;VALUE=DATE:20311223
+SUMMARY:☄️ Ursiderne – forventet maksimum
+DESCRIPTION:En mindre meteorregn omkring vintersolhverv. Bedst sent på
+  natten. Maksimum er en prognose og kan forskydes\; tjek altid årets 
+ IMO-kalender tæt på datoen.
+CATEGORIES:Meteorregn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:season-december-2031@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20311222T015715Z
+DTEND:20311222T025715Z
+SUMMARY:☀️ Vintersolhverv
+DESCRIPTION:Astronomisk vintersolhverv indtræffer cirka kl. 02:57 dans
+ k tid.
+CATEGORIES:Årstider
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fullmoon-203112281734@astronomikalender
+DTSTAMP:20260731T135918Z
+DTSTART:20311228T173409Z
+DTEND:20311228T183409Z
+SUMMARY:🌕 Fuldmåne – Koldmåne
+DESCRIPTION:Fuldmånen kulminerer cirka kl. 18:34 dansk tid. Det tradit
+ ionelle månedsnavn er koldmåne.
+CATEGORIES:Månen
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
