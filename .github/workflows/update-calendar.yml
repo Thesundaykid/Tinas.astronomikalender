@@ -2,7 +2,7 @@ name: Opdater astronomikalender
 
 on:
   schedule:
-    - cron: "17 3 1 12 *"
+    - cron: "0 2 1 * *"
   workflow_dispatch:
   push:
     paths:
@@ -16,12 +16,15 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
+
       - name: Generér kalender for seks år
         run: python generate_calendar.py --start-year "$(date +%Y)" --years 6
+
       - name: Commit ændringer
         run: |
           git config user.name "github-actions[bot]"
