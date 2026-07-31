@@ -2,7 +2,7 @@ name: Opdater astronomikalender
 
 on:
   schedule:
-    - cron: "0 2 1 * *"
+    - cron: "17 3 1 12 *"
   workflow_dispatch:
   push:
     paths:
@@ -12,11 +12,18 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: astronomikalender-update
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v6
         with:
@@ -29,6 +36,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add docs/astronomikalender.ics
-          git diff --cached --quiet || git commit -m "Opdater astronomikalender"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "Kalenderen er allerede opdateret"
+          else
+            git commit -m "Opdater astronomikalender"
+            git pull --rebase origin main
+            git push origin main
+          fi
