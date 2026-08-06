@@ -221,6 +221,22 @@ def build_events(start_year: int, years: int) -> list[Event]:
         for month,day,title,desc in SEASONAL_EVENTS:
             start=date(year,month,day)
             events.append(Event(f"seasonal-{month:02d}{day:02d}-{year}@astronomikalender",f"✨ {title}",desc,start,start+timedelta(days=1),"Sæsonens himmel"))
+      
+        # Særlige astronomiske begivenheder
+        if year == 2026:
+            start = date(2026, 8, 12)
+            events.append(
+                Event(
+                    "solar-eclipse-20260812@astronomikalender",
+                    "🌑 Solformørkelse",
+                    "Stor delvis solformørkelse synlig fra Danmark om aftenen mellem 19.10 og 20.50. Maximum 20.04 "
+                    "Brug altid godkendte solformørkelsesbriller ved observation af Solen.",
+                    start,
+                    start + timedelta(days=1),
+                    "Solformørkelse"
+                )
+            )
+    
     def sort_key(ev):
         if isinstance(ev.start, datetime):
             return ev.start.astimezone(UTC)
