@@ -3,15 +3,339 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Astronomikalender Danmark</title>
+
+  <title>Tinas Astronomikalender Danmark</title>
+
   <style>
-    :root{color-scheme:dark}body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:48px 22px;background:#09111f;color:#eef3ff;line-height:1.6}main{background:#121d30;padding:32px;border-radius:22px;border:1px solid #2d3b55}h1{line-height:1.1}a.button{display:inline-block;margin:10px 0;padding:12px 18px;border-radius:999px;background:#d9e6ff;color:#09111f;text-decoration:none;font-weight:700}code{overflow-wrap:anywhere;background:#09111f;padding:.15em .35em;border-radius:.3em}.muted{color:#b9c5d9}</style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 22px;
+      background: #09111f;
+      color: #eef3ff;
+      line-height: 1.6;
+    }
+
+    main {
+      background: #121d30;
+      padding: 32px;
+      border-radius: 22px;
+      border: 1px solid #2d3b55;
+    }
+
+    h1 {
+      line-height: 1.1;
+      margin-top: 0;
+    }
+
+    h2 {
+      margin-top: 36px;
+    }
+
+    a.button,
+    button.copy-button {
+      display: inline-block;
+      margin: 6px 6px 6px 0;
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 999px;
+      background: #d9e6ff;
+      color: #09111f;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    a.button:hover,
+    button.copy-button:hover {
+      opacity: 0.9;
+    }
+
+    .info {
+      margin-top: 24px;
+      padding: 18px;
+      background: #09111f;
+      border-radius: 14px;
+      border: 1px solid #2d3b55;
+    }
+
+    .automatic {
+      margin-top: 24px;
+      padding: 18px;
+      background: #182640;
+      border-radius: 14px;
+    }
+
+    .calendar-url {
+      display: block;
+      overflow-wrap: anywhere;
+      background: #09111f;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #2d3b55;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    .muted {
+      color: #b9c5d9;
+    }
+
+    .status {
+      min-height: 24px;
+      color: #b9c5d9;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid #2d3b55;
+      color: #b9c5d9;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 12px;
+      }
+
+      main {
+        padding: 24px 20px;
+      }
+
+      a.button,
+      button.copy-button {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+      }
+    }
+  </style>
 </head>
-<body><main>
-  <h1>🌌 Tinas astronomikalender Danmark</h1>
-  <p>Abonnér på fuldmåner, meteorregn, jævndøgn, solhverv og sæsonens bedste ting på nattehimlen.</p>
-  <p><a class="button" href="astronomikalender.ics">Abonnér / hent kalenderen</a></p>
-  <h2>Kalenderadresse</h2>
-  <p>Brug adressen til denne <code>astronomikalender.ics</code>-fil som kalenderabonnement i Apple Kalender, Google Kalender eller Outlook.</p>
-  <p class="muted">Tiderne er beregnet til dansk tid. Meteorregnenes maksimum er observationsprognoser og kan forskydes lidt.</p>
-</main></body></html>
+
+<body>
+
+<main>
+
+  <h1>🌌 Tinas Astronomikalender Danmark</h1>
+
+  <p>
+    En kalender til dig, der gerne vil huske at kigge op.
+  </p>
+
+  <p>
+    Følg med i fuldmåner, meteorregn, solformørkelser,
+    jævndøgn, solhverv og sæsonens bedste oplevelser
+    på nattehimlen over Danmark.
+  </p>
+
+
+  <!-- ABONNEMENT -->
+
+  <h2>🌙 Abonnér på kalenderen</h2>
+
+  <p>
+    Tilføj kalenderen som en <strong>abonnementskalender</strong>,
+    så får du automatisk nye og opdaterede astronomiske
+    begivenheder.
+  </p>
+
+  <p>
+    <a
+      class="button"
+      href="webcal://thesundaykid.github.io/Tinas.astronomikalender/astronomikalender.ics">
+      🌙 Abonnér på kalenderen
+    </a>
+
+    <button
+      class="copy-button"
+      id="copy-button"
+      type="button">
+      📋 Kopiér kalenderadresse
+    </button>
+  </p>
+
+  <p id="copy-status" class="status" aria-live="polite"></p>
+
+
+  <!-- AUTOMATISK OPDATERING -->
+
+  <div class="automatic">
+
+    <strong>✨ Kalenderen opdaterer automatisk</strong>
+
+    <p>
+      Når der bliver tilføjet nye astronomiske begivenheder
+      eller eksisterende begivenheder bliver opdateret,
+      bliver kalenderabonnementet også opdateret.
+    </p>
+
+    <p>
+      Du behøver derfor <strong>ikke</strong> hente eller
+      installere kalenderen igen.
+    </p>
+
+    <p class="muted">
+      Din kalenderapp bestemmer selv, hvor ofte den henter
+      opdateringer. Derfor kan der gå lidt tid, før en ny
+      begivenhed dukker op.
+    </p>
+
+  </div>
+
+
+  <!-- IPHONE -->
+
+  <h2>📱 iPhone & iPad</h2>
+
+  <div class="info">
+
+    <p>
+      Tryk først på
+      <strong>📋 Kopiér kalenderadresse</strong>.
+    </p>
+
+    <p>
+      Gå derefter til:
+    </p>
+
+    <p>
+      <strong>
+        Indstillinger → Apps → Kalender →
+        Kalenderkonti → Tilføj konto → Anden →
+        Tilføj abonnementskalender
+      </strong>
+    </p>
+
+    <p>
+      Indsæt kalenderadressen og tryk
+      <strong>Næste → Gem</strong>.
+    </p>
+
+    <p class="muted">
+      Det er vigtigt at tilføje kalenderen som et
+      <strong>abonnement</strong> og ikke blot importere
+      kalenderfilen. Så kan fremtidige opdateringer komme
+      automatisk.
+    </p>
+
+  </div>
+
+
+  <!-- KALENDERADRESSE -->
+
+  <h2>🔗 Kalenderadresse</h2>
+
+  <p>
+    Hvis du vil tilføje kalenderen manuelt i Apple Kalender,
+    Google Kalender, Outlook eller en anden kalenderapp,
+    skal du bruge denne adresse:
+  </p>
+
+  <code
+    class="calendar-url"
+    id="calendar-url">https://thesundaykid.github.io/Tinas.astronomikalender/astronomikalender.ics</code>
+
+  <p>
+    <button
+      class="copy-button"
+      id="copy-button-second"
+      type="button">
+      📋 Kopiér kalenderadresse
+    </button>
+  </p>
+
+
+  <!-- INDHOLD -->
+
+  <h2>🔭 Hvad får du i kalenderen?</h2>
+
+  <p>
+    🌕 Fuldmåner og deres traditionelle månedsnavne<br>
+    ☄️ De vigtigste årlige meteorregn<br>
+    ☀️ Jævndøgn og solhverv<br>
+    🌑 Særlige astronomiske begivenheder som formørkelser<br>
+    🌌 Sæsonens stjernehimmel, Mælkevejen, nordlys,
+    lysende natskyer og zodiakallys
+  </p>
+
+
+  <!-- OM -->
+
+  <h2>✨ Om kalenderen</h2>
+
+  <p class="muted">
+    Kalenderen er lavet til observation fra Danmark.
+    Tidspunkter for blandt andet fuldmåner, jævndøgn og
+    solhverv vises i dansk tid.
+  </p>
+
+  <p class="muted">
+    Meteorregnenes maksimum er observationsprognoser og kan
+    forskydes lidt fra år til år. Vejr, lysforurening og
+    månelys har også stor betydning for, hvad du kan se.
+  </p>
+
+
+  <footer>
+    🌙 Tinas Astronomikalender Danmark ·
+    En lille påmindelse om at kigge op.
+  </footer>
+
+</main>
+
+
+<script>
+  const calendarUrl =
+    "https://thesundaykid.github.io/Tinas.astronomikalender/astronomikalender.ics";
+
+  const copyStatus = document.getElementById("copy-status");
+
+  async function copyCalendarUrl(button) {
+    try {
+      await navigator.clipboard.writeText(calendarUrl);
+
+      copyStatus.textContent = "✓ Kalenderadressen er kopieret";
+
+      const originalText = button.textContent;
+
+      button.textContent = "✓ Kopieret!";
+
+      setTimeout(() => {
+        button.textContent = originalText;
+        copyStatus.textContent = "";
+      }, 3000);
+
+    } catch (error) {
+
+      copyStatus.textContent =
+        "Kunne ikke kopiere automatisk. Markér kalenderadressen og kopiér den manuelt.";
+
+    }
+  }
+
+  document
+    .getElementById("copy-button")
+    .addEventListener("click", function () {
+      copyCalendarUrl(this);
+    });
+
+  document
+    .getElementById("copy-button-second")
+    .addEventListener("click", function () {
+      copyCalendarUrl(this);
+    });
+</script>
+
+</body>
+</html>
